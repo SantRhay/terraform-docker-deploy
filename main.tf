@@ -19,3 +19,5 @@ resource "aws_instance" "devops_server" {
     Name = "DevOpsServer"
   }
 }
+
+# update pipeline
